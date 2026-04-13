@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IEC61850_Consol", "IEC61850_Consol.csproj", "{2E36B07D-69DE-42FD-AF63-E3083DA218BB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2E36B07D-69DE-42FD-AF63-E3083DA218BB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2E36B07D-69DE-42FD-AF63-E3083DA218BB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2E36B07D-69DE-42FD-AF63-E3083DA218BB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2E36B07D-69DE-42FD-AF63-E3083DA218BB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DBE57977-39AA-4E1D-8955-B1647D762FA7}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,223 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2E36B07D-69DE-42FD-AF63-E3083DA218BB}|IEC61850_Consol.csproj|c:\\users\\user\\source\\repos\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E36B07D-69DE-42FD-AF63-E3083DA218BB}|IEC61850_Consol.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E36B07D-69DE-42FD-AF63-E3083DA218BB}|IEC61850_Consol.csproj|c:\\users\\user\\source\\repos\\consoleapp1\\sampledvaluessubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E36B07D-69DE-42FD-AF63-E3083DA218BB}|IEC61850_Consol.csproj|solutionrelative:sampledvaluessubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E36B07D-69DE-42FD-AF63-E3083DA218BB}|IEC61850_Consol.csproj|c:\\users\\user\\source\\repos\\consoleapp1\\sampledvaluescontrolblock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E36B07D-69DE-42FD-AF63-E3083DA218BB}|IEC61850_Consol.csproj|solutionrelative:sampledvaluescontrolblock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E36B07D-69DE-42FD-AF63-E3083DA218BB}|IEC61850_Consol.csproj|c:\\users\\user\\source\\repos\\consoleapp1\\mmsvalue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E36B07D-69DE-42FD-AF63-E3083DA218BB}|IEC61850_Consol.csproj|solutionrelative:mmsvalue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E36B07D-69DE-42FD-AF63-E3083DA218BB}|IEC61850_Consol.csproj|c:\\users\\user\\source\\repos\\consoleapp1\\iec61850commonapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E36B07D-69DE-42FD-AF63-E3083DA218BB}|IEC61850_Consol.csproj|solutionrelative:iec61850commonapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E36B07D-69DE-42FD-AF63-E3083DA218BB}|IEC61850_Consol.csproj|c:\\users\\user\\source\\repos\\consoleapp1\\control.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E36B07D-69DE-42FD-AF63-E3083DA218BB}|IEC61850_Consol.csproj|solutionrelative:control.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E36B07D-69DE-42FD-AF63-E3083DA218BB}|IEC61850_Consol.csproj|c:\\users\\user\\source\\repos\\consoleapp1\\iec61850clientapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E36B07D-69DE-42FD-AF63-E3083DA218BB}|IEC61850_Consol.csproj|solutionrelative:iec61850clientapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E36B07D-69DE-42FD-AF63-E3083DA218BB}|IEC61850_Consol.csproj|c:\\users\\user\\source\\repos\\consoleapp1\\goosesubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E36B07D-69DE-42FD-AF63-E3083DA218BB}|IEC61850_Consol.csproj|solutionrelative:goosesubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E36B07D-69DE-42FD-AF63-E3083DA218BB}|IEC61850_Consol.csproj|c:\\users\\user\\source\\repos\\consoleapp1\\iec61850_consol.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{2E36B07D-69DE-42FD-AF63-E3083DA218BB}|IEC61850_Consol.csproj|solutionrelative:iec61850_consol.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Downloads\\libiec61850-1.6\\libiec61850-1.6\\dotnet\\IEC61850forCSharp\\SampledValuesSubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E36B07D-69DE-42FD-AF63-E3083DA218BB}|IEC61850_Consol.csproj|c:\\users\\user\\source\\repos\\consoleapp1\\tls.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E36B07D-69DE-42FD-AF63-E3083DA218BB}|IEC61850_Consol.csproj|solutionrelative:tls.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E36B07D-69DE-42FD-AF63-E3083DA218BB}|IEC61850_Consol.csproj|c:\\users\\user\\source\\repos\\consoleapp1\\reportcontrolblock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E36B07D-69DE-42FD-AF63-E3083DA218BB}|IEC61850_Consol.csproj|solutionrelative:reportcontrolblock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Control.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ConsoleApp1\\Control.cs",
+              "RelativeDocumentMoniker": "Control.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ConsoleApp1\\Control.cs",
+              "RelativeToolTip": "Control.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAACMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T10:20:12.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IEC61850ClientAPI.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ConsoleApp1\\IEC61850ClientAPI.cs",
+              "RelativeDocumentMoniker": "IEC61850ClientAPI.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ConsoleApp1\\IEC61850ClientAPI.cs",
+              "RelativeToolTip": "IEC61850ClientAPI.cs",
+              "ViewState": "AgIAABoMAAAAAAAAAAA2wCUMAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T08:05:04.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SampledValuesSubscriber.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ConsoleApp1\\SampledValuesSubscriber.cs",
+              "RelativeDocumentMoniker": "SampledValuesSubscriber.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ConsoleApp1\\SampledValuesSubscriber.cs",
+              "RelativeToolTip": "SampledValuesSubscriber.cs",
+              "ViewState": "AgIAALwBAAAAAAAAAAAAAMgBAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T08:03:43.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T14:39:20.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MmsValue.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ConsoleApp1\\MmsValue.cs",
+              "RelativeDocumentMoniker": "MmsValue.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ConsoleApp1\\MmsValue.cs",
+              "RelativeToolTip": "MmsValue.cs",
+              "ViewState": "AgIAADgBAAAAAAAAAAAAAPQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T10:21:00.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GooseSubscriber.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ConsoleApp1\\GooseSubscriber.cs",
+              "RelativeDocumentMoniker": "GooseSubscriber.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ConsoleApp1\\GooseSubscriber.cs",
+              "RelativeToolTip": "GooseSubscriber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T10:17:53.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SampledValuesControlBlock.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ConsoleApp1\\SampledValuesControlBlock.cs",
+              "RelativeDocumentMoniker": "SampledValuesControlBlock.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ConsoleApp1\\SampledValuesControlBlock.cs",
+              "RelativeToolTip": "SampledValuesControlBlock.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAAAIUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T08:04:41.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IEC61850CommonAPI.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ConsoleApp1\\IEC61850CommonAPI.cs",
+              "RelativeDocumentMoniker": "IEC61850CommonAPI.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ConsoleApp1\\IEC61850CommonAPI.cs",
+              "RelativeToolTip": "IEC61850CommonAPI.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAAAFIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T14:46:19.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IEC61850_Consol",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ConsoleApp1\\IEC61850_Consol.csproj",
+              "RelativeDocumentMoniker": "IEC61850_Consol.csproj",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ConsoleApp1\\IEC61850_Consol.csproj",
+              "RelativeToolTip": "IEC61850_Consol.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-08T15:30:45.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TLS.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ConsoleApp1\\TLS.cs",
+              "RelativeDocumentMoniker": "TLS.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ConsoleApp1\\TLS.cs",
+              "RelativeToolTip": "TLS.cs",
+              "ViewState": "AgIAACgCAAAAAAAAAAAiwDUCAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T14:46:28.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ReportControlBlock.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ConsoleApp1\\ReportControlBlock.cs",
+              "RelativeDocumentMoniker": "ReportControlBlock.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ConsoleApp1\\ReportControlBlock.cs",
+              "RelativeToolTip": "ReportControlBlock.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T14:45:03.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SampledValuesSubscriber.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\libiec61850-1.6\\libiec61850-1.6\\dotnet\\IEC61850forCSharp\\SampledValuesSubscriber.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Downloads\\libiec61850-1.6\\libiec61850-1.6\\dotnet\\IEC61850forCSharp\\SampledValuesSubscriber.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\libiec61850-1.6\\libiec61850-1.6\\dotnet\\IEC61850forCSharp\\SampledValuesSubscriber.cs",
+              "RelativeToolTip": "..\\..\\..\\Downloads\\libiec61850-1.6\\libiec61850-1.6\\dotnet\\IEC61850forCSharp\\SampledValuesSubscriber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T14:42:22.271Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
