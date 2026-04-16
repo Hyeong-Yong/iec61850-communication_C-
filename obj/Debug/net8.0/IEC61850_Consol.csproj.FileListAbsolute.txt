@@ -12,3 +12,10 @@ C:\Users\User\source\repos\ConsoleApp1\obj\Debug\net8.0\refint\IEC61850_Consol.d
 C:\Users\User\source\repos\ConsoleApp1\obj\Debug\net8.0\IEC61850_Consol.pdb
 C:\Users\User\source\repos\ConsoleApp1\obj\Debug\net8.0\IEC61850_Consol.genruntimeconfig.cache
 C:\Users\User\source\repos\ConsoleApp1\obj\Debug\net8.0\ref\IEC61850_Consol.dll
+C:\Users\User\source\repos\ConsoleApp1\obj\Debug\net8.0\IEC61850_Consol.sourcelink.json
+C:\Users\User\source\repos\ConsoleApp1\bin\Debug\net8.0\PacketDotNet.dll
+C:\Users\User\source\repos\ConsoleApp1\bin\Debug\net8.0\SharpPcap.dll
+C:\Users\User\source\repos\ConsoleApp1\bin\Debug\net8.0\System.Text.Encoding.CodePages.dll
+C:\Users\User\source\repos\ConsoleApp1\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Text.Encoding.CodePages.dll
+C:\Users\User\source\repos\ConsoleApp1\obj\Debug\net8.0\IEC61850_Consol.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\ConsoleApp1\obj\Debug\net8.0\IEC61850.EAE05C6A.Up2Date

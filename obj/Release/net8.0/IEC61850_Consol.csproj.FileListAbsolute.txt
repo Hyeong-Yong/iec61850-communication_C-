@@ -1,0 +1,15 @@
+C:\Users\User\source\repos\ConsoleApp1\bin\Release\net8.0\IEC61850_Consol.exe
+C:\Users\User\source\repos\ConsoleApp1\bin\Release\net8.0\IEC61850_Consol.deps.json
+C:\Users\User\source\repos\ConsoleApp1\bin\Release\net8.0\IEC61850_Consol.runtimeconfig.json
+C:\Users\User\source\repos\ConsoleApp1\bin\Release\net8.0\IEC61850_Consol.dll
+C:\Users\User\source\repos\ConsoleApp1\bin\Release\net8.0\IEC61850_Consol.pdb
+C:\Users\User\source\repos\ConsoleApp1\obj\Release\net8.0\IEC61850_Consol.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\ConsoleApp1\obj\Release\net8.0\IEC61850_Consol.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\ConsoleApp1\obj\Release\net8.0\IEC61850_Consol.AssemblyInfo.cs
+C:\Users\User\source\repos\ConsoleApp1\obj\Release\net8.0\IEC61850_Consol.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\ConsoleApp1\obj\Release\net8.0\IEC61850_Consol.sourcelink.json
+C:\Users\User\source\repos\ConsoleApp1\obj\Release\net8.0\IEC61850_Consol.dll
+C:\Users\User\source\repos\ConsoleApp1\obj\Release\net8.0\refint\IEC61850_Consol.dll
+C:\Users\User\source\repos\ConsoleApp1\obj\Release\net8.0\IEC61850_Consol.pdb
+C:\Users\User\source\repos\ConsoleApp1\obj\Release\net8.0\IEC61850_Consol.genruntimeconfig.cache
+C:\Users\User\source\repos\ConsoleApp1\obj\Release\net8.0\ref\IEC61850_Consol.dll

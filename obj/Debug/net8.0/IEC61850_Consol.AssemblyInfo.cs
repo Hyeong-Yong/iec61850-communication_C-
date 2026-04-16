@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("IEC61850_Consol")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+701a9e90ba68008924311a8d499e023e1866f3bf")]
 [assembly: System.Reflection.AssemblyProductAttribute("IEC61850_Consol")]
 [assembly: System.Reflection.AssemblyTitleAttribute("IEC61850_Consol")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
